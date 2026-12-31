@@ -3,9 +3,9 @@
 > Clear angel number meanings for love, money, twin flames and Bible study.
 
 ## Key pages
-- [Home](https://shaubanalee.github.io/angel-number-guide/)
-- [222 meaning](https://shaubanalee.github.io/angel-number-guide/222-angel-number-meaning.html)
-- [444 meaning](https://shaubanalee.github.io/angel-number-guide/444-angel-number-meaning.html)
-- [777 meaning](https://shaubanalee.github.io/angel-number-guide/777-angel-number-meaning.html)
-- [1111 meaning](https://shaubanalee.github.io/angel-number-guide/1111-angel-number-meaning.html)
-- [Sitemap](https://shaubanalee.github.io/angel-number-guide/sitemap.xml)
+- [Home](https://shaubanalee.github.io/angelnumber/)
+- [222 meaning](https://shaubanalee.github.io/angelnumber/222-angel-number-meaning.html)
+- [444 meaning](https://shaubanalee.github.io/angelnumber/444-angel-number-meaning.html)
+- [777 meaning](https://shaubanalee.github.io/angelnumber/777-angel-number-meaning.html)
+- [1111 meaning](https://shaubanalee.github.io/angelnumber/1111-angel-number-meaning.html)
+- [Sitemap](https://shaubanalee.github.io/angelnumber/sitemap.xml)
